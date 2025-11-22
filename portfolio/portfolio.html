@@ -1,0 +1,264 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>portfolio</title>
+
+    <style>
+        body {
+            height: 300vh;
+            background-image: linear-gradient(to bottom right, #070F2B, #1B1A55, #535C91, #9290C3);
+            font-family: cursive;
+        }
+
+        .portfolio {
+            color: white;
+        }
+
+        a {
+            text-decoration: none;
+            color: white;
+        }
+
+        .nav-main {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            width: 1100px;
+            border: 2px solid white;
+            padding-left: 30px;
+            padding-right: 30px;
+            border-radius: 50px;
+            margin: 20px auto;
+        }
+
+        .btn-nav {
+            display: flex;
+            align-items: center;
+            border: 2px solid white;
+            border-radius: 20px;
+            background-color: transparent;
+            padding: 10px;
+            color: white;
+
+        }
+
+        .banner-colour {
+            height: 350px;
+            width: 1100px;
+            background-color: rgba(255, 255, 255, 0.1);
+            backdrop-filter: blur(10px);
+            border-radius: 20px;
+            display: flex;
+            justify-content: center;
+            padding-left: 30px;
+            padding-right: 30px;
+        }
+
+        .banner {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            width: 100%;
+        }
+
+        .picture {
+            width: 300px;
+            height: 300px;
+            object-fit: cover;
+            border-radius: 50%;
+            border: 3px solid white;
+            margin-right: 10px;
+        }
+
+        .banner-text {
+            max-width: 60%;
+            color: white;
+            margin-left: 10px;
+            margin-top: -140px;
+        }
+
+        .banner-parent {
+            display: flex;
+            justify-content: center;
+        }
+        .banner-title{
+            font-size: 50px;
+        }
+        .banner-tex{
+            font-size: 20px;
+        }
+
+        .card-body {
+            border: 2px solid white;
+            width: 350px;
+
+        }
+
+        .card {
+            width: 350px;
+        }
+
+        .card-text {
+            color: white;
+            margin-left: 10px;
+        }
+
+        .project-btn {
+            display: flex;
+            align-items: center;
+            border: 2px solid white;
+            border-radius: 15px;
+            background-color: transparent;
+            padding: 10px;
+            color: white;
+            margin-left: 10px;
+            margin-bottom: 10px;
+        }
+
+        .project-main {
+            width: 1100px;
+            display: flex;
+            justify-content: space-between;
+        }
+
+        .parent-project {
+            display: flex;
+            justify-content: center;
+        }
+
+        .title {
+            text-align: center;
+            color: white;
+        }
+
+        .about-text {
+            text-align: center;
+            color: white;
+        }
+
+        .box-about {
+            color: white;
+        }
+
+        .parent-about {
+            display: flex;
+            justify-content: center;
+            margin-top: 50px;
+        }
+        .about-list {
+           display: flex;
+           justify-content: center;  
+           gap: 80px;                 
+           text-align: center;        
+           margin-top: 20px;
+        }
+        .about-list ul {
+           list-style: none;
+           padding: 0;
+        }
+    </style>
+</head>
+
+<body>
+
+    <!--navbar-->
+    <div class="nav-main">
+        <h2 class="portfolio">My portfolio</h2>
+
+        <nav>
+            <a href="">Home</a>
+            <a href="">About</a>
+            <a href="">Skills</a>
+            <a href="">Projects</a>
+            <a href="">Contact</a>
+        </nav>
+
+        <button class="btn-nav">message</button>
+    </div>
+
+    <!--banner-->
+    <div class="banner-parent">
+        <div class="banner-colour">
+            <div class="banner">
+                <div class="banner-text">
+                    <h1 class="banner-title">Welcome to my <br>portfolio</h1>
+                    <p class="banner-tex">My name is Tahmeed Toymur and I am a student in web designing.</p>
+                </div>
+                <img src="IMG_3021 cropped.jpg" class="picture">
+            </div>
+        </div>
+    </div>
+
+    <!--about-->
+    <div class="parent-about">
+        <div class="box-about">
+            <h1 class="about-text">About Me</h1>
+            <p>My name is Tahmeed Toymur and I am 11 years old in Year 7. I live in London, England.</p>
+            <div class="about-list">
+                <div>
+                    <h2>Interest</h2>
+                    <ul>
+                        <li>Football</li>
+                        <li>Chess</li>
+                        <li>Legos</li>
+                    </ul>
+                </div>
+                <div>
+                    <h2>Favourite Subjects</h2>
+                <ul>
+                    <li>IT</li>
+                    <li>Maths</li>
+                    <li>Art</li>
+                </ul>
+            </div>
+            </div>
+        </div>
+    </div><br><br>
+
+    <!--project-->
+    <h1 class="title">My Projects</h1>
+    <div class="parent-project">
+        <div class="project-main">
+            <div class="card-body">
+                <img src="Screenshot 2025-11-16 122242.png" alt="" class="card">
+                <div class="card-text">
+                    <h2>A form</h2>
+                    <p>A full functional form using only HTML with no CSS and JavaScript</p>
+                </div>
+                <div>
+                    <button class="project-btn">Live Link</button>
+                </div>
+
+            </div>
+
+            <div class="card-body">
+                <img src="Screenshot 2025-11-16 122242.png" alt="" class="card">
+                <div class="card-text">
+                    <h2>A form</h2>
+                    <p>A full functional form using only HTML with no CSS and JavaScript</p>
+                </div>
+                <div>
+                    <button class="project-btn">Live Link</button>
+                </div>
+
+            </div>
+
+            <div class="card-body">
+                <img src="Screenshot 2025-11-16 122242.png" alt="" class="card">
+                <div class="card-text">
+                    <h2>A form</h2>
+                    <p>A full functional form using only HTML with no CSS and JavaScript</p>
+                </div>
+                <div>
+                    <button class="project-btn">Live Link</button>
+                </div>
+
+            </div>
+        </div>
+    </div>
+
+</body>
+

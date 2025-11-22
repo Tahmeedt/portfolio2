@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio</title>
+
+    <style>
+        body {
+            height: 200vh;
+            margin: 0;
+            background-image: linear-gradient(to bottom right, #070F2B, #1B1A55, #535C91, #9290C3);
+            font-family: cursive;
+            color: white;
+        }
+
+        /* Navbar */
+        .nav-main {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            width: 1100px;
+            border: 2px solid white;
+            padding: 10px 30px;
+            border-radius: 50px;
+            margin: 20px auto;
+        }
+
+        a {
+            text-decoration: none;
+            color: white;
+            margin: 0 10px;
+        }
+
+        .btn-nav {
+            display: flex;
+            align-items: center;
+            border: 2px solid white;
+            border-radius: 20px;
+            background-color: transparent;
+            padding: 10px;
+        }
+
+        /* Banner */
+        .banner-colour {
+            height: 250px;
+            width: 90%;
+            max-width: 1100px;
+            margin: 20px auto;
+            background-color: rgba(255, 255, 255, 0.1);
+            backdrop-filter: blur(10px);
+            /* glass effect */
+            border-radius: 20px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+        .banner {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            width: 100%;
+        }
+
+        .banner-text {
+            max-width: 60%;
+        }
+
+        .banner-text h1 {
+            margin: 0;
+            font-size: 28px;
+        }
+
+        .banner-text p {
+            margin: 5px 0 0 0;
+            font-size: 18px;
+        }
+
+        /* Profile picture */
+        .picture {
+            width: 150px;
+            height: 150px;
+            object-fit: cover;
+            border-radius: 50%;
+            border: 3px solid white;
+        }
+
+    </style>
+</head>
+
+<body>
+
+    <!-- Navbar -->
+    <div class="nav-main">
+        <h2 class="portfolio">My portfolio</h2>
+        <nav>
+            <a href="#">Home</a>
+            <a href="#">About</a>
+            <a href="#">Skills</a>
+            <a href="#">Contact</a>
+        </nav>
+        <button class="btn-nav">Message</button>
+    </div>
+
+    <!-- Banner -->
+    <div class="banner-colour">
+        <div class="banner">
+            <div class="banner-text">
+                <h1>Welcome to my portfolio</h1>
+                <p>My name is Tahmeed Toymur and I am a student in web designing</p>
+            </div>
+            <img src="" class="picture">
+        </div>
+    </div>
+
+</body>
+
+</html>
